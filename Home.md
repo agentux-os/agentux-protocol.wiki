@@ -1,6 +1,6 @@
 **AUXP** (AgentUX Protocol) is the contract between **AgentUX Command** and **AgentUX nodes**: how a node introduces itself, reports what it is doing, and receives commands — without Command ever touching the node's socket, database, credentials or worktrees.
 
-This repository holds the contract as **JSON Schemas and fixtures**; the [README](https://github.com/agentux-os/agentux-protocol#readme) is the normative text. This wiki explains it and tracks what is implemented.
+This repository holds the contract as **JSON Schemas and fixtures**; the [README](https://github.com/agentux-os/agentux-protocol#readme) is the normative text. It also holds **`auxp`**, the contract for Rust (methods, message checks, error codes, policy defaults, enrollment formats, provision files), tested against the schemas and fixtures and used by both agentux-core's gateway and agentux-command. This wiki explains it and tracks what is implemented.
 
 | | |
 |---|---|
